@@ -1,5 +1,4 @@
-.quarto/
+/.quarto/
 **/*.quarto_ipynb
-_output/*
 
 *.html
